@@ -1,0 +1,45 @@
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('/fundo.png');
+    background-size: 100% 100%;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    max-width: 350px;
+    padding-left: 100px;
+}
+.hero-title{
+    font-size: 3rem;
+    font-weight: 300;
+    color:blueviolet;
+}
+.hero-subtitle{
+    font-size: 3rem;
+    color:brown;
+    font-family: "Pacifico", cursive;
+}
+.hero-phrase{
+    color: blue;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    max-width: 500px;
+}
+.hero-description{
+    display:block;
+    font-size: 1.6rem;
+    color: blueviolet;
+    margin-top: 0.5rem; 
+}
+.hero-image{
+    display:flex;
+    width: 50%;
+    padding: 30px;
+    margin-top: 10px;
+}
